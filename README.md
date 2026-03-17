@@ -2,7 +2,7 @@
 
 将冗长的研报/财报/产业分析，浓缩为一份极具洞察力的**投研备忘录**，并渲染为精美的深色主题图片。
 
-![demo](examples/demo.png)
+![template](examples/template.png)
 
 ## 特点
 
